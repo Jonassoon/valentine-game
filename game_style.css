@@ -1,0 +1,38 @@
+body {
+    background-color: #89cff0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #3a3f58;
+}
+
+p {
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #3a3f58;
+}
+
+
+.heart {
+    position: absolute;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+#h1 { top: 1px; left: 100px; }
+#h2 { top: 200px; left: 300px; }
+#h3 { top: 120px; left: 500px; }
+#h4 { top: 350px; left: 150px; }
+#h5 { top: 400px; left: 450px; }
+
+.hidden {
+    display: none;
+}
+
+.heart.pop {
+    transform: scale(0);
+}
